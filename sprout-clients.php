@@ -4,7 +4,7 @@
  * Plugin URI: https://sproutinvoices.com/sprout-clients/
  * Description: Contact relationship management to increase productivity in gaining clients and business relationships.
  * Author: Sprout Apps
- * Version: 3.2.4
+ * Version: 3.2.5
  * Author URI: https://sproutinvoices.com
  * Text Domain: sprout-invoices
  * Domain Path: languages
@@ -14,6 +14,12 @@
  * SC directory
  */
 define( 'SC_PATH', WP_PLUGIN_DIR . '/' . basename( dirname( __FILE__ ) ) );
+
+
+if ( ! defined( 'SC_EOL_NOTICE' ) ) {
+	define( 'SC_EOL_NOTICE', true );
+	require_once dirname( __FILE__ ) . '/includes/class-sc-eol-notice.php';
+}
 /**
  * Plugin File
  */

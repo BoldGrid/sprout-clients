@@ -1,3 +1,6 @@
+= 3.2.5 =
+* Notice: Added a dismissible admin notice that development and support for this product are ending.
+
 = 3.2.4 =
 * Security: Patched reflected XSS vulnerability in the records admin table purge button
 

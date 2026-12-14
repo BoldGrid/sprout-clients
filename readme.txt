@@ -4,13 +4,15 @@ Donate link: https://sproutinvoices.com/sprout-clients/
 Tags: crm, leads, client management, invoicing, emailing, messaging
 Requires at least: 5.5
 Tested up to: 7.1
-Stable tag: 3.2.4
+Stable tag: 3.2.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Properly leveraging your contact lists isn’t sending out a single email to the entire list asking for work — instead you need to build business relationships. Managing contacts and customers shouldn’t be a burden, and  Sprout Clients wants to make the that entire process easier and less time consuming.
+No longer receiving updates, security patches, or new development. Support for active customers remains through Friday, February 12, 2027.
 
 == Description ==
+Sprout Clients will no longer receive updates, security patches, or new development. Existing client records may remain available, but compatibility with newer versions of WordPress may degrade over time. Support for active customers remains available through Friday, February 12, 2027. On that date, this product and related services will be shut down, and product support will end.
+
 
 > <strong>Sprout Apps Family</strong><br>
 > Sprout Clients is a standalone Lead Management plugin and is complimentary to [Sprout Invoices](https://wordpress.org/plugins/sprout-invoices/), another free business centric plugin from [Sprout Apps](https://sproutinvoices.com/?utm_medium=link&utm_campaign=free&utm_source=wordpress.org).
@@ -67,9 +69,16 @@ Make sure to review the [Sprout Clients](https://sproutinvoices.com/sprout-clien
 
 == Upgrade Notice ==
 
+= 3.2.5 =
+This is the final release. This plugin will no longer receive updates, security patches, or new development. Compatibility with newer versions of WordPress may degrade. Support for active customers remains available through Friday, February 12, 2027. On that date, product support will end.
+
+= Earlier =
 WooCommerce, Stats dashboard, time tracking updates and more.
 
 == Changelog ==
+
+= 3.2.5 =
+* Notice: Added a dismissible admin notice that development and support for this product are ending.
 
 = 3.2.4 =
 * Security: Patched reflected XSS vulnerability in the records admin table purge button
